@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101018">
+  <meta name="description" content="FaceTube — Sua criatividade vale dinheiro. Vídeos, criadores e comunidades em um só lugar.">
+  <title>FaceTube — Sua criatividade vale dinheiro</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="FaceTube início"><span class="brand-mark">F</span><span>Face<span class="brand-accent">Tube</span></span></a>
+    <label class="search"><span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="Buscar vídeos, criadores e comunidades"></label>
+    <button class="avatar" id="profileButton" aria-label="Perfil">G</button>
+  </header>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <p class="side-label">MENU PRINCIPAL</p>
+      <button class="nav-item active" data-view="feed">⌂ <span>Início</span></button>
+      <button class="nav-item" data-view="studio">＋ <span>Studio</span></button>
+      <button class="nav-item" data-view="market">◇ <span>Marketplace</span></button>
+      <button class="nav-item" data-view="community">◎ <span>Comunidades</span></button>
+      <button class="nav-item" data-view="connections">↗ <span>Redes conectadas</span></button>
+      <button class="nav-item" data-view="earnings">R$ <span>Ganhos</span></button>
+      <div class="sidebar-note"><strong>Sua criatividade vale dinheiro.</strong><small>FaceTube • versão inicial independente</small></div>
+    </aside>
+    <main id="mainContent" tabindex="-1">
+      <section class="hero">
+        <div><span class="eyebrow">UM UNIVERSO DE CRIADORES</span><h1>Seu conteúdo.<br><span>Seu espaço.</span></h1><p>Descubra vídeos, encontre sua comunidade e prepare suas próximas publicações.</p><button class="primary" data-go="studio">Começar no Studio <span>→</span></button></div>
+        <div class="hero-art" aria-hidden="true"><div class="orb orb-one"></div><div class="orb orb-two"></div><div class="play">▶</div><span class="hero-caption">FACETUBE</span></div>
+      </section>
+      <section class="section-head"><div><span class="eyebrow">PARA DESCOBRIR</span><h2>Feed em destaque</h2></div><span class="soft-pill">Prévia local</span></section>
+      <section id="feedList" class="feed-grid">
+        <article class="video-card"><div class="video-thumb thumb-purple"><span>▶</span><small>01:24</small></div><div class="video-meta"><div class="creator-dot">C</div><div><strong>Comece por aqui</strong><p>Equipe FaceTube · Boas-vindas</p></div></div><p class="card-copy">Este é o espaço inicial da sua plataforma. Os vídeos reais aparecerão quando o backend e os envios estiverem conectados.</p></article>
+        <article class="video-card"><div class="video-thumb thumb-blue"><span>✦</span><small>02:10</small></div><div class="video-meta"><div class="creator-dot orange">✦</div><div><strong>Ideias que viram projetos</strong><p>FaceTube Studio · Criatividade</p></div></div><p class="card-copy">Prepare conteúdos e organize suas ideias em um só lugar.</p></article>
+      </section>
+      <section class="notice"><span>ⓘ</span><div><strong>Base independente em construção</strong><p>Esta primeira entrega cria a interface no GitHub. Login seguro, banco de dados, upload de vídeos, pagamentos e publicação automática exigem configuração de serviços e permissões oficiais.</p></div></section>
+    </main>
+  </div>
+  <footer>FaceTube © 2026 <span>Feito para criadores.</span></footer>
+  <script src="./app.js" defer></script>
+</body>
+</html>
