@@ -1,1 +1,20 @@
-{"name":"FaceTube","short_name":"FaceTube","start_url":"./","display":"standalone","background_color":"#101018","theme_color":"#101018","description":"Sua criatividade vale dinheiro."}
+{
+  "id": "./",
+  "name": "FaceTube — Sua criatividade vale dinheiro",
+  "short_name": "FaceTube",
+  "description": "Vídeos, criadores e comunidades em um só lugar.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#101018",
+  "theme_color": "#101018",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
