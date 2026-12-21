@@ -2,9 +2,9 @@
 <html lang="pt-BR">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101018">
-  <meta name="description" content="FaceTube — Sua criatividade vale dinheiro. Vídeos, criadores e comunidades em um só lugar.">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#08080d">
+  <meta name="description" content="FaceTube — Sua criatividade vale dinheiro. Descubra vídeos e criadores.">
   <title>FaceTube — Sua criatividade vale dinheiro</title>
   <link rel="manifest" href="./manifest.webmanifest">
   <link rel="stylesheet" href="./styles.css">
@@ -12,34 +12,69 @@
 <body>
   <header class="topbar">
     <a class="brand" href="#" aria-label="FaceTube início"><span class="brand-mark">F</span><span>Face<span class="brand-accent">Tube</span></span></a>
-    <label class="search"><span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="Buscar vídeos, criadores e comunidades"></label>
-    <button class="avatar" id="profileButton" aria-label="Perfil">G</button>
+    <label class="search"><span>⌕</span><input id="searchInput" type="search" placeholder="Buscar vídeos e criadores"></label>
+    <button class="profile-button" id="profileButton">Entrar</button>
   </header>
   <div class="app-shell">
     <aside class="sidebar">
-      <p class="side-label">MENU PRINCIPAL</p>
-      <button class="nav-item active" data-view="feed">⌂ <span>Início</span></button>
-      <button class="nav-item" data-view="studio">＋ <span>Studio</span></button>
-      <button class="nav-item" data-view="market">◇ <span>Marketplace</span></button>
-      <button class="nav-item" data-view="community">◎ <span>Comunidades</span></button>
-      <button class="nav-item" data-view="connections">↗ <span>Redes conectadas</span></button>
-      <button class="nav-item" data-view="earnings">R$ <span>Ganhos</span></button>
-      <div class="sidebar-note"><strong>Sua criatividade vale dinheiro.</strong><small>FaceTube • versão inicial independente</small></div>
+      <p class="side-label">FACE TUBE</p>
+      <button class="nav-item active" data-view="feed">⌂ <span>Para você</span></button>
+      <button class="nav-item" data-view="studio">＋ <span>Publicar vídeo</span></button>
+      <button class="nav-item" data-view="connections">↗ <span>Conectar redes</span></button>
+      <div class="sidebar-note"><strong>Sua criatividade vale dinheiro.</strong><small>Um universo de vídeos e criadores.</small></div>
     </aside>
-    <main id="mainContent" tabindex="-1">
-      <section class="hero">
-        <div><span class="eyebrow">UM UNIVERSO DE CRIADORES</span><h1>Seu conteúdo.<br><span>Seu espaço.</span></h1><p>Descubra vídeos, encontre sua comunidade e prepare suas próximas publicações.</p><button class="primary" data-go="studio">Começar no Studio <span>→</span></button></div>
-        <div class="hero-art" aria-hidden="true"><div class="orb orb-one"></div><div class="orb orb-two"></div><div class="play">▶</div><span class="hero-caption">FACETUBE</span></div>
+    <main id="mainContent">
+      <section class="feed-heading"><div><span class="eyebrow">DESCUBRA • CRIE • COMPARTILHE</span><h1>Para você</h1></div><span id="sessionBadge" class="soft-pill">Visitante</span></section>
+      <section id="feedList" class="video-feed" aria-label="Feed de vídeos">
+        <article class="feed-slide demo-slide">
+          <video class="feed-video" autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=900&q=80">
+            <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
+          </video>
+          <div class="video-shade"></div>
+          <div class="video-copy"><span class="eyebrow">BEM-VINDO AO FACETUBE</span><h2>Seu próximo vídeo favorito começa aqui.</h2><p>Este é um vídeo de demonstração. Entre ou publique o primeiro vídeo da comunidade.</p><button class="primary" data-go="studio">Publicar meu vídeo</button></div>
+          <div class="video-actions"><button class="action-button" data-action="like-demo">♡<small>Curtir</small></button><button class="action-button" data-action="comment-demo">▢<small>Comentar</small></button><button class="action-button" data-action="share-demo">↗<small>Compartilhar</small></button></div>
+          <span class="demo-tag">VÍDEO DEMONSTRATIVO</span>
+        </article>
       </section>
-      <section class="section-head"><div><span class="eyebrow">PARA DESCOBRIR</span><h2>Feed em destaque</h2></div><span class="soft-pill">Prévia local</span></section>
-      <section id="feedList" class="feed-grid">
-        <article class="video-card"><div class="video-thumb thumb-purple"><span>▶</span><small>01:24</small></div><div class="video-meta"><div class="creator-dot">C</div><div><strong>Comece por aqui</strong><p>Equipe FaceTube · Boas-vindas</p></div></div><p class="card-copy">Este é o espaço inicial da sua plataforma. Os vídeos reais aparecerão quando o backend e os envios estiverem conectados.</p></article>
-        <article class="video-card"><div class="video-thumb thumb-blue"><span>✦</span><small>02:10</small></div><div class="video-meta"><div class="creator-dot orange">✦</div><div><strong>Ideias que viram projetos</strong><p>FaceTube Studio · Criatividade</p></div></div><p class="card-copy">Prepare conteúdos e organize suas ideias em um só lugar.</p></article>
-      </section>
-      <section class="notice"><span>ⓘ</span><div><strong>Base independente em construção</strong><p>Esta primeira entrega cria a interface no GitHub. Login seguro, banco de dados, upload de vídeos, pagamentos e publicação automática exigem configuração de serviços e permissões oficiais.</p></div></section>
     </main>
   </div>
-  <footer>FaceTube © 2026 <span>Feito para criadores.</span></footer>
-  <script src="./app.js" defer></script>
+  <dialog id="authDialog" class="modal">
+    <form id="authForm" class="modal-card">
+      <button type="button" class="modal-close" data-close="authDialog" aria-label="Fechar">×</button>
+      <span class="eyebrow">SUA CONTA FACETUBE</span><h2 id="authTitle">Entrar</h2>
+      <p class="muted">Acesse seu perfil ou crie uma conta gratuita.</p>
+      <label id="nameWrap" class="field hidden">Nome de exibição<input id="displayName" autocomplete="name" maxlength="60" placeholder="Como quer aparecer?"></label>
+      <label class="field">E-mail<input id="authEmail" type="email" autocomplete="email" required placeholder="voce@email.com"></label>
+      <label class="field">Senha<input id="authPassword" type="password" autocomplete="current-password" minlength="8" required placeholder="Mínimo de 8 caracteres"></label>
+      <button class="primary wide" id="authSubmit" type="submit">Entrar</button>
+      <button class="text-button" id="toggleAuth" type="button">Ainda não tem conta? Criar cadastro</button>
+      <button class="text-button" id="forgotPassword" type="button">Esqueci minha senha</button>
+      <p id="authMessage" class="form-message" aria-live="polite"></p>
+    </form>
+  </dialog>
+  <dialog id="studioDialog" class="modal">
+    <form id="postForm" class="modal-card">
+      <button type="button" class="modal-close" data-close="studioDialog" aria-label="Fechar">×</button>
+      <span class="eyebrow">COMPARTILHE COM A COMUNIDADE</span><h2>Publicar vídeo</h2>
+      <p class="muted">Entre na sua conta para publicar. O vídeo será enviado ao armazenamento do FaceTube.</p>
+      <label class="field">Legenda<textarea id="postBody" maxlength="5000" required placeholder="O que está acontecendo?"></textarea></label>
+      <label class="field upload-field">Escolher vídeo<input id="postFile" type="file" accept="video/mp4,video/webm,video/quicktime" required><small>MP4, WebM ou MOV. Limite atual: 50 MB.</small></label>
+      <button class="primary wide" type="submit" id="publishButton">Publicar no FaceTube</button>
+      <p id="postMessage" class="form-message" aria-live="polite"></p>
+    </form>
+  </dialog>
+  <dialog id="connectionsDialog" class="modal">
+    <div class="modal-card">
+      <button type="button" class="modal-close" data-close="connectionsDialog" aria-label="Fechar">×</button>
+      <span class="eyebrow">CONTAS EXTERNAS</span><h2>Conectar redes</h2>
+      <p class="muted">As conexões serão ativadas somente por autorização oficial de cada plataforma. Nunca informe a senha de outra rede diretamente no FaceTube.</p>
+      <div class="connection-list">
+        <div><b>Instagram</b><span>Integração oficial a configurar</span></div><div><b>Facebook</b><span>Integração oficial a configurar</span></div><div><b>YouTube</b><span>Integração oficial a configurar</span></div><div><b>TikTok</b><span>Integração oficial a configurar</span></div><div><b>WhatsApp</b><span>Compartilhamento por link disponível</span></div><div><b>Kwai • Snapchat • Telegram</b><span>Disponibilidade conforme APIs e permissões</span></div>
+      </div>
+      <p class="form-message">Nenhuma conta externa está conectada ainda.</p>
+    </div>
+  </dialog>
+  <footer>FaceTube © 2026 <span>Sua criatividade vale dinheiro.</span></footer>
+  <script type="module" src="./app.js"></script>
 </body>
 </html>
