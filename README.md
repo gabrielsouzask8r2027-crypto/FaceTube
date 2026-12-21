@@ -1,31 +1,47 @@
-# FaceTube — base independente
+# FaceTube — Sua criatividade vale dinheiro
 
-**Slogan:** Sua criatividade vale dinheiro.
+Projeto web independente do FaceTube, preservando a identidade visual de feed vertical com navegação flutuante.
 
-Esta é a primeira base web independente criada no repositório. Ela contém uma interface responsiva e navegável para:
-- Feed inicial
-- Studio com preparação local de rascunho
-- Marketplace de influência (estrutura visual)
-- Comunidades (estrutura visual)
-- Redes conectadas (estado explicitamente não conectado)
-- Ganhos do criador (estrutura visual)
+## O que já está implementado
 
-## Estado real desta entrega
+- Interface responsiva com feed vertical e navegação superior, lateral e inferior.
+- Cadastro, login, logout e recuperação de senha pelo Supabase Auth.
+- Perfis básicos criados automaticamente no cadastro.
+- Publicação de vídeos MP4, WebM e MOV até 50 MB no Supabase Storage.
+- Feed público de vídeos publicados.
+- Curtidas e descurtidas persistentes.
+- Comentários persistentes.
+- Seguir e deixar de seguir criadores.
+- Compartilhamento do link da página.
+- Regras de segurança RLS nas tabelas e no armazenamento de mídia.
 
-Esta versão é somente a camada inicial do aplicativo. Ela **não** possui ainda autenticação, banco de dados, upload persistente, publicação de vídeos, pagamentos, painel administrativo real ou integrações OAuth. Não informe aos usuários que as redes estão conectadas ou que pagamentos estão ativos.
+## O que ainda não está concluído
 
-## Abrir localmente
+- Mensagens privadas em tempo real.
+- Comunidades e grupos.
+- Marketplace completo e campanhas pagas.
+- Carteira, pagamentos reais e repasses a criadores.
+- Integrações OAuth oficiais com Instagram, Facebook, TikTok, YouTube e outras redes.
+- Ferramentas completas do Art Studio, moderação e painel administrativo.
+- Testes finais de ponta a ponta e publicação pública confirmada.
 
-Abra `index.html` em um navegador ou publique os arquivos em uma hospedagem de site estático. Para testar o modo offline, sirva por HTTP/HTTPS (service workers não funcionam em `file://`).
+As tabelas iniciais de campanhas, transações e conexões sociais já existem no banco, mas isso não significa que pagamentos ou redes externas estejam ativos.
 
-## Próximas etapas técnicas
+## Tecnologia
 
-1. Configurar hospedagem independente e domínio.
-2. Definir backend e banco de dados com regras de segurança.
-3. Criar cadastro/login e perfis.
-4. Implementar upload e armazenamento de mídia.
-5. Integrar APIs oficiais de redes, conforme elegibilidade e permissões de cada plataforma.
-6. Implementar pagamentos reais, webhooks e carteira.
-7. Adicionar moderação, denúncias, privacidade e painel administrativo.
+- Front-end: HTML, CSS e JavaScript.
+- Autenticação, banco de dados e armazenamento: Supabase.
+- Hospedagem pública: GitHub Pages (a ativar nas configurações do repositório).
 
-Integrações externas exigem credenciais próprias e consentimento do titular. Nunca coloque senhas ou chaves secretas no código do navegador.
+A chave Supabase usada no navegador é uma chave publicável. Nunca colocar chaves secretas ou service_role no front-end.
+
+## Publicação
+
+O repositório inclui um workflow em `.github/workflows/pages.yml`. No GitHub, abra **Settings → Pages** e selecione **GitHub Actions** como fonte. Depois, cada envio para a branch `main` dispara a publicação.
+
+## Limites e segurança
+
+- O bucket de vídeos é privado; o acesso usa URLs assinadas e políticas de Storage.
+- Nunca pedir senhas de Instagram, Facebook ou outras plataformas dentro do FaceTube.
+- Integrações sociais exigem aplicativos OAuth próprios, análise/aprovação das plataformas e permissões adequadas.
+- Pagamentos só devem ser ativados depois de integrar um provedor, validar webhooks e testar o fluxo financeiro.
